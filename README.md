@@ -1,50 +1,84 @@
-# Welcome to your Expo app 👋
+# FitTrack - Fitness Tracker App 💪
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A comprehensive fitness tracking mobile application built with React Native and Expo.
 
-## Get started
+## About
 
-1. Install dependencies
+FitTrack is a mobile fitness tracking application designed to help users monitor their workouts, track progress, and achieve their fitness goals. The app provides an intuitive interface for logging exercises, tracking metrics, and visualizing progress over time.
+
+## Features (Coming Soon)
+
+- **Workout Tracking**: Log and monitor your daily workouts
+- **Progress Visualization**: View your fitness journey through charts and statistics
+- **Custom Workout Plans**: Create and follow personalized workout routines
+- **Goal Setting**: Set and track fitness goals
+- **Exercise Library**: Access a comprehensive database of exercises with instructions
+- **User Profiles**: Create and customize your fitness profile
+
+## Technology Stack
+
+- [React Native](https://reactnative.dev/) - Cross-platform mobile framework
+- [Expo](https://expo.dev) - React Native development platform
+- [TypeScript](https://www.typescriptlang.org/) - Type-safe JavaScript
+- [React Navigation](https://reactnavigation.org/) - Navigation library for React Native
+- [Async Storage](https://react-native-async-storage.github.io/async-storage/) - Data persistence
+
+## Getting Started
+
+### Prerequisites
+
+- [Node.js](https://nodejs.org/) (LTS version recommended)
+- [npm](https://www.npmjs.com/) or [yarn](https://yarnpkg.com/)
+- [Expo Go](https://expo.dev/go) app on your mobile device or emulator/simulator
+
+### Installation
+
+1. Clone the repository (or download the source code)
+
+2. Install dependencies
 
    ```bash
    npm install
    ```
 
-2. Start the app
+3. Start the development server
 
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+4. Open the app on your device:
+   - Scan the QR code with the Expo Go app (Android) or Camera app (iOS)
+   - Use an [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
+   - Use an [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## Project Structure
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+- **app/** - Main application code with file-based routing
+- **assets/** - Images, fonts, and other static assets
+- **components/** - Reusable UI components
+- **context/** - React context for state management
+- **styles/** - Theme and styling definitions
 
-## Get a fresh project
+## Development Roadmap
 
-When you're ready, run:
+This project is under active development. Future updates will include:
 
-```bash
-npm run reset-project
-```
+- User authentication and profile management
+- Social sharing capabilities
+- Integration with health platforms
+- Advanced analytics and reporting
+- Nutrition tracking
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## Contributing
 
-## Learn more
+Contributions are welcome! This section will be updated with contribution guidelines as the project evolves.
 
-To learn more about developing your project with Expo, look at the following resources:
+## License
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+This project is licensed under the MIT License - see the LICENSE file for details.
 
-## Join the community
+## Acknowledgments
 
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+- [Expo Documentation](https://docs.expo.dev/)
+- [React Native Documentation](https://reactnative.dev/docs/getting-started)
